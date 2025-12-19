@@ -1,0 +1,17 @@
+Filesystem      Size  Used Avail Use% Mounted on
+none            7.8G     0  7.8G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            7.8G  4.0K  7.8G   1% /mnt/wsl
+drivers         954G  411G  543G  44% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            7.8G   84K  7.8G   1% /mnt/wslg
+none            7.8G     0  7.8G   0% /usr/lib/wsl/lib
+rootfs          7.8G  2.7M  7.8G   1% /init
+none            7.8G  508K  7.8G   1% /run
+none            7.8G     0  7.8G   0% /run/lock
+none            7.8G     0  7.8G   0% /run/shm
+none            7.8G  100K  7.8G   1% /mnt/wslg/versions.txt
+none            7.8G  100K  7.8G   1% /mnt/wslg/doc
+A:\             224G  132G   92G  60% /mnt/a
+B:\             112G   31G   82G  28% /mnt/b
+C:\             954G  411G  543G  44% /mnt/c
+tmpfs           1.6G   20K  1.6G   1% /run/user/1000
